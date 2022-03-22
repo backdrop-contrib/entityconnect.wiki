@@ -8,6 +8,9 @@ The "Edit content" button will take the user to the edit form of the referenced 
 
 This module is based off the [Node Connect](https://www.drupal.org/project/nodeconnect) module.
 
+
+Left over from the readme file:
+
 4.1 If you set default button visibility to ON
   4.1.a Go to a form (add or edit form) which contain an entityreference field
         and you should see an add (+) and/or edit (pencil) button after your field.
