@@ -1,5 +1,3 @@
-Welcome to the Entity connect wiki!
-
 The Entity connect module expands the entity reference auto-complete field by adding add new content and edit current content buttons.
 
 The "Add new content" button will allow a new entity to be added via an add form, and then return the user to the original form.
